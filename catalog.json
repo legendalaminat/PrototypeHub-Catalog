@@ -1,5 +1,21 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-11-28",
-  "plugins": []
+  "updatedAt": "2026-11-29",
+  "plugins": [
+    {
+      "id": "pulse-pc",
+      "displayName": "PulsePc",
+      "pluginType": "Pulse Pc",
+      "version": "1.1.0",
+      "author": "LaMiNaT",
+      "authorProfileId": "TYPE-LaMiNaT-22",
+      "description": "Полная системная телеметрия ПК в реальном времени: CPU, потоки, RAM, GPU, питание, диски, сеть и диагностические отчёты.",
+      "downloadUrl": "https://githubusercontent.com",
+      "sha256": "7A3D71C529D1583D6A267AA81D7E012AC08D9A9F32F334C514D5ACC7BB3C89D6",
+      "sizeBytes": 0,
+      "origin": 0,
+      "approved": true,
+      "downloadsCount": 0
+    }
+  ]
 }
