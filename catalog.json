@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-16",
   "plugins": [
     {
       "id": "pulse-pc",
@@ -13,6 +13,20 @@
       "downloadUrl": "PulsePc.typehub",
       "sha256": "9adb43449b40218ee7db3a77557c0c672679a58b08aff008beb19c23d0cba4f2",
       "sizeBytes": 50443,
+      "origin": 0,
+      "approved": true,
+      "downloadsCount": 0
+    },
+    {
+      "id": "prototypehub-sandbox",
+      "displayName": "PrototypeHub Sandbox",
+      "pluginType": "Workspace Extension",
+      "version": "0.1.0",
+      "author": "PrototypeHub",
+      "description": "Полноценная среда разработки PrototypeHub: редактор, проекты, Explorer, Console и изолированный запуск кода. Устанавливается отдельно.",
+      "downloadUrl": "PrototypeHub-Sandbox-0.1.0.typehub",
+      "sha256": "92ddabb8f771de6b87e243b108f24cb1fefbf6a44a8af5ca85087a3e41178ed4",
+      "sizeBytes": 291376,
       "origin": 0,
       "approved": true,
       "downloadsCount": 0
