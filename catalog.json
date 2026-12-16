@@ -1,36 +1,36 @@
 {
-  "catalogVersion": 1,
-  "plugins": [
-    {
-      "approved": true,
-      "author": "LaMiNaT",
-      "authorProfileId": "TYPE-LaMiNaT-22",
-      "description": "Фундамент",
-      "displayName": "PulsePc",
-      "downloadUrl": "PulsePc.typehub",
-      "downloadsCount": 0,
-      "id": "pulse-pc",
-      "origin": 0,
-      "pluginType": "Pulse Pc",
-      "sha256": "9adb43449b40218ee7db3a77557c0c672679a58b08aff008beb19c23d0cba4f2",
-      "sizeBytes": 50443,
-      "version": "1.2.1"
-    },
-    {
-      "approved": true,
-      "author": "LaMiNaT",
-      "authorProfileId": "TYPE-LaMiNaT-22",
-      "description": "",
-      "displayName": "PrototypeHub Sandbox",
-      "downloadUrl": "https:\/\/raw.githubusercontent.com\/legendalaminat\/PrototypeHub-Catalog\/main\/sandbox-0-1-ae05260b1e0b673009359980190fad22a68426aa697acf88108263f70e485aac-55ec77f0.typehub",
-      "downloadsCount": 0,
-      "id": "sandbox",
-      "origin": 0,
-      "pluginType": "Pulse Pc",
-      "sha256": "ae05260b1e0b673009359980190fad22a68426aa697acf88108263f70e485aac",
-      "sizeBytes": 79082,
-      "version": "0.1"
-    }
-  ],
-  "updatedAt": "2026-12-16"
+    "catalogVersion":  1,
+    "plugins":  [
+                    {
+                        "approved":  true,
+                        "author":  "LaMiNaT",
+                        "authorProfileId":  "TYPE-LaMiNaT-22",
+                        "description":  "Р В¤РЎС“Р Р…Р Т‘Р В°Р СР ВµР Р…РЎвЂљ",
+                        "displayName":  "PulsePc",
+                        "downloadUrl":  "PulsePc.typehub",
+                        "downloadsCount":  0,
+                        "id":  "pulse-pc",
+                        "origin":  0,
+                        "pluginType":  "Pulse Pc",
+                        "sha256":  "9adb43449b40218ee7db3a77557c0c672679a58b08aff008beb19c23d0cba4f2",
+                        "sizeBytes":  50443,
+                        "version":  "1.2.1"
+                    },
+                    {
+                        "approved":  true,
+                        "author":  "LaMiNaT",
+                        "authorProfileId":  "TYPE-LaMiNaT-22",
+                        "description":  "РЎСЂРµРґР° СЂР°Р·СЂР°Р±РѕС‚РєРё PrototypeHub: СЂРµРґР°РєС‚РѕСЂ, РїСЂРѕРµРєС‚С‹, Explorer, Console Рё РёРЅСЃС‚СЂСѓРјРµРЅС‚С‹ Р·Р°РїСѓСЃРєР°.",
+                        "displayName":  "PrototypeHub Sandbox",
+                        "downloadUrl":  "https://raw.githubusercontent.com/legendalaminat/PrototypeHub-Catalog/main/prototypehub-sandbox-0-1-1-bb8ba7d4f4214db89cbde8677f19381d65d99c165d163d7d1b96bcb676767f48-0d22d4c2.typehub",
+                        "downloadsCount":  0,
+                        "id":  "prototypehub-sandbox",
+                        "origin":  0,
+                        "pluginType":  "workspace-extension",
+                        "sha256":  "bb8ba7d4f4214db89cbde8677f19381d65d99c165d163d7d1b96bcb676767f48",
+                        "sizeBytes":  323998,
+                        "version":  "0.1.1"
+                    }
+                ],
+    "updatedAt":  "2026-12-16"
 }
