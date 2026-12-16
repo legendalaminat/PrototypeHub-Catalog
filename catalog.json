@@ -25,8 +25,8 @@
       "author": "PrototypeHub",
       "description": "Полноценная среда разработки PrototypeHub: редактор, проекты, Explorer, Console и изолированный запуск кода. Устанавливается отдельно.",
       "downloadUrl": "PrototypeHub-Sandbox-0.1.0.typehub",
-      "sha256": "0fa32e5b6ec69915a9d07477e87ab2f7c6497d21ae5b7ad2c4066dbbbe2c94ba",
-      "sizeBytes": 291828,
+      "sha256": "d8e1406da93f9c0bbe694cb6506aa5817a5bbe81c13cdc9ed94b591658224f4e",
+      "sizeBytes": 324373,
       "origin": 0,
       "approved": true,
       "downloadsCount": 0
