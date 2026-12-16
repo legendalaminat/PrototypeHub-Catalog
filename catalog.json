@@ -5,7 +5,7 @@
       "approved": true,
       "author": "LaMiNaT",
       "authorProfileId": "TYPE-LaMiNaT-22",
-      "description": "\u0424\u0443\u043d\u0434\u0430\u043c\u0435\u043d\u0442",
+      "description": "Фундамент",
       "displayName": "PulsePc",
       "downloadUrl": "PulsePc.typehub",
       "downloadsCount": 0,
@@ -20,7 +20,7 @@
       "approved": true,
       "author": "LaMiNaT",
       "authorProfileId": "TYPE-LaMiNaT-22",
-      "description": "\u0421\u0440\u0435\u0434\u0430 \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0438 PrototypeHub: \u0440\u0435\u0434\u0430\u043a\u0442\u043e\u0440, \u043f\u0440\u043e\u0435\u043a\u0442\u044b, Explorer, Console \u0438 \u0438\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u044b \u0437\u0430\u043f\u0443\u0441\u043a\u0430.",
+      "description": "Среда разработки PrototypeHub: редактор, проекты, Explorer, Console и инструменты запуска.",
       "displayName": "PrototypeHub Sandbox",
       "downloadUrl": "https://raw.githubusercontent.com/legendalaminat/PrototypeHub-Catalog/main/prototypehub-sandbox-0-1-1-bb8ba7d4f4214db89cbde8677f19381d65d99c165d163d7d1b96bcb676767f48-0d22d4c2.typehub",
       "downloadsCount": 0,
@@ -30,7 +30,22 @@
       "sha256": "bb8ba7d4f4214db89cbde8677f19381d65d99c165d163d7d1b96bcb676767f48",
       "sizeBytes": 323998,
       "version": "0.1.1"
+    },
+    {
+      "approved": true,
+      "author": "LaMiNaT",
+      "authorProfileId": "TYPE-LaMiNaT-22",
+      "description": "Измерение скорости загрузки и отдачи, ping и jitter через Cloudflare Speedtest. Публикует результаты в общую память PrototypeHub.",
+      "displayName": "Internet Meter",
+      "downloadUrl": "https://raw.githubusercontent.com/legendalaminat/PrototypeHub-Catalog/main/internet-meter-1-0-0-246c3ab2fc20cae5ce7dd2a900e5c0194ee0a56ed1f3bfa401de06d2a2f88134.typehub",
+      "downloadsCount": 0,
+      "id": "internet-meter",
+      "origin": 0,
+      "pluginType": "Network utility",
+      "sha256": "246c3ab2fc20cae5ce7dd2a900e5c0194ee0a56ed1f3bfa401de06d2a2f88134",
+      "sizeBytes": 23160,
+      "version": "1.0.0"
     }
   ],
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-17"
 }
