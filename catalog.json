@@ -1,21 +1,36 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-11-29",
   "plugins": [
     {
-      "id": "pulse-pc",
-      "displayName": "PulsePc",
-      "pluginType": "Pulse Pc",
-      "version": "1.2.1",
+      "approved": true,
       "author": "LaMiNaT",
       "authorProfileId": "TYPE-LaMiNaT-22",
       "description": "Фундамент",
+      "displayName": "PulsePc",
       "downloadUrl": "PulsePc.typehub",
+      "downloadsCount": 0,
+      "id": "pulse-pc",
+      "origin": 0,
+      "pluginType": "Pulse Pc",
       "sha256": "9adb43449b40218ee7db3a77557c0c672679a58b08aff008beb19c23d0cba4f2",
       "sizeBytes": 50443,
-      "origin": 0,
+      "version": "1.2.1"
+    },
+    {
       "approved": true,
-      "downloadsCount": 0
+      "author": "LaMiNaT",
+      "authorProfileId": "TYPE-LaMiNaT-22",
+      "description": "",
+      "displayName": "PrototypeHub Sandbox",
+      "downloadUrl": "https:\/\/raw.githubusercontent.com\/legendalaminat\/PrototypeHub-Catalog\/main\/sandbox-0-1-ae05260b1e0b673009359980190fad22a68426aa697acf88108263f70e485aac-55ec77f0.typehub",
+      "downloadsCount": 0,
+      "id": "sandbox",
+      "origin": 0,
+      "pluginType": "Pulse Pc",
+      "sha256": "ae05260b1e0b673009359980190fad22a68426aa697acf88108263f70e485aac",
+      "sizeBytes": 79082,
+      "version": "0.1"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-16"
 }
