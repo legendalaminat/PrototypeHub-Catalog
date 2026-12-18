@@ -47,5 +47,20 @@
       "version": "1.0.0"
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "sandboxRelease": {
+    "approved": true,
+    "author": "LaMiNaT",
+    "authorProfileId": "TYPE-LaMiNaT-22",
+    "description": "Среда разработки PrototypeHub: редактор, проекты, Explorer, Console и инструменты запуска.",
+    "displayName": "PrototypeHub Sandbox",
+    "downloadUrl": "https://raw.githubusercontent.com/legendalaminat/PrototypeHub-Catalog/main/prototypehub-sandbox-0-1-2-c9a0d791d678e797b60ae77cbd1298a91290df95e47f7ac085fadbdc3d29fc32.typehub",
+    "downloadsCount": 0,
+    "id": "prototypehub-sandbox",
+    "origin": 0,
+    "pluginType": "workspace-extension",
+    "sha256": "c9a0d791d678e797b60ae77cbd1298a91290df95e47f7ac085fadbdc3d29fc32",
+    "sizeBytes": 331080,
+    "version": "0.1.2"
+  }
 }
