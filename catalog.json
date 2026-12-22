@@ -45,9 +45,24 @@
       "sha256": "246c3ab2fc20cae5ce7dd2a900e5c0194ee0a56ed1f3bfa401de06d2a2f88134",
       "sizeBytes": 23160,
       "version": "1.0.0"
+    },
+    {
+      "approved": true,
+      "author": "LaMiNaT",
+      "authorProfileId": "TYPE-LaMiNaT-22",
+      "description": "Тесты Direct3D 11 и апскейла. Датчики ПК и параметры выбранного окна через PulsePC с разрешения пользователя.",
+      "displayName": "GPU Lab",
+      "downloadUrl": "https://raw.githubusercontent.com/legendalaminat/PrototypeHub-Catalog/main/gpu-lab-0-1-9-c43bce18e5c51ec22cf7ef30b1b78e08c714ceec1478af11bd92f76707b86ce1.typehub",
+      "downloadsCount": 0,
+      "id": "gpu-lab",
+      "origin": 0,
+      "pluginType": "isolated-runtime",
+      "sha256": "c43bce18e5c51ec22cf7ef30b1b78e08c714ceec1478af11bd92f76707b86ce1",
+      "sizeBytes": 42227,
+      "version": "0.1.9"
     }
   ],
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-22",
   "sandboxRelease": {
     "approved": true,
     "author": "LaMiNaT",
