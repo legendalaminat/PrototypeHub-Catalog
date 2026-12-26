@@ -111,9 +111,25 @@
       "sizeBytes": 93512,
       "packageGrant": "QhtvM6LL8u1ipClzC4bg62b405PL0xDaIsYDIN+JJPgqjESFPOweeDg+M20QtlBfGMmnYcHLPnY/c412Xi8/cK/66zo1xTbSt1aVaZ94lFRAi7ZIWR8CuLG0OnYpjse0LePiZQPcLZJf3tAgbWTbEHv/p7pWaYnslBTwKmgf/L79OCo6nFjDTU3Mnsi+iD0bKvRLuLfedWBoaeuRY4effPr1BV41PbproBzqSvgGzfs+TnnUERJM3GOUc/f0qs73ZJKGWQwy8ENIO0un/1x9HDrkvceJNF2+J4sFTF8s/aVo42Bg71tKWShnZblcS5G1yBCjsqQSb/6zxOcr0QlTHJ9GP6v6J27RAAgrHY+z2XviaIsnbTK+TikeMfFaLoofyyApaUgIaMLjc/PE9OceQtmQsO+jV6ffooCWS/xqxNSTCNT92sIBqy6EcJZBy0Ar17wRDJZM5gMWN3rG1O31RlNBKNaWI6VzWAnMEsEalnrA6iXwjsOsR6kyUq4r2Amf",
       "downloadUrl": "https://raw.githubusercontent.com/legendalaminat/PrototypeHub-Catalog/main/prototypehub-vpn-0-4-3-bbf593385d7b66be9e7d839aec4a0bd80157ae4b88fad9cfcd42aff980d96365.typehub"
+    },
+    {
+      "id": "prototypehub-clip-lab",
+      "displayName": "Clip Lab",
+      "pluginType": "host-tool",
+      "description": "Автоматический поиск моментов и отдельная нарезка по таймкодам. Локально, с доступным чатом и метаданными.",
+      "author": "LaMiNaT",
+      "authorProfileId": "TYPE-LaMiNaT-22",
+      "version": "0.6.5",
+      "origin": 0,
+      "approved": true,
+      "sizeBytes": 3283782,
+      "sha256": "36c1b743e9a393dbf9d0ea262c2705f9e2c427337084cdc466cd233bf1f8ac14",
+      "downloadUrl": "https://raw.githubusercontent.com/legendalaminat/PrototypeHub-Catalog/main/prototypehub-clip-lab-0-6-5-36c1b743e9a393dbf9d0ea262c2705f9e2c427337084cdc466cd233bf1f8ac14.typehub",
+      "downloadsCount": 0,
+      "packageGrant": "bD0wwjqBTKNSIfWFvTUSAqD67E4tkZrKcREWUtuxeouS+tDMtB6WvYowGDRgeaM8hAcnm2YK1GmiTGPdTbzg75bseZdaUPO0cIyprsu2cBTPBFwo5LPtATiJQRQNIolba0ZDrdi4armo3aN6inlr1/ms4V719WZZQQe0F5ePQCPM9rcf8VHIwo6fvDD9B7pobW6jcvutbIGlP8UbTgTnSmJU3yQDqm+LwG9dMEiGUjYOoQgkPj7t7gBzZEmHn+ykLn+dyN2spCnTm5JgnuH8xKkzx7079kzN7vztnVyNOf7zLMRpcYrxxylwfx9VF2Yf5rjXulV6042wZH3D1ll/Bcm1sAi773qyT64PrHH695OkRS0PeyQPo0ExVhprXklcYwvdKHli5sqE5uVnWKnT39nq36NXpDPNgpaF+PcpUro0RVGpQLODNODLnK5zHY8eMe3XvEpX0E6KIuovCAx8tAT+saE+nct5Kvh9cZrZh8VU4eCbGv0uEGc9baKnqux9"
     }
   ],
-  "updatedAt": "2026-12-26T17:44:20Z",
+  "updatedAt": "2026-12-26T18:06:16.4196254+00:00",
   "sandboxRelease": {
     "approved": true,
     "author": "LaMiNaT",
