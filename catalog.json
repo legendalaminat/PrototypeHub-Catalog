@@ -129,7 +129,7 @@
       "packageGrant": "bD0wwjqBTKNSIfWFvTUSAqD67E4tkZrKcREWUtuxeouS+tDMtB6WvYowGDRgeaM8hAcnm2YK1GmiTGPdTbzg75bseZdaUPO0cIyprsu2cBTPBFwo5LPtATiJQRQNIolba0ZDrdi4armo3aN6inlr1/ms4V719WZZQQe0F5ePQCPM9rcf8VHIwo6fvDD9B7pobW6jcvutbIGlP8UbTgTnSmJU3yQDqm+LwG9dMEiGUjYOoQgkPj7t7gBzZEmHn+ykLn+dyN2spCnTm5JgnuH8xKkzx7079kzN7vztnVyNOf7zLMRpcYrxxylwfx9VF2Yf5rjXulV6042wZH3D1ll/Bcm1sAi773qyT64PrHH695OkRS0PeyQPo0ExVhprXklcYwvdKHli5sqE5uVnWKnT39nq36NXpDPNgpaF+PcpUro0RVGpQLODNODLnK5zHY8eMe3XvEpX0E6KIuovCAx8tAT+saE+nct5Kvh9cZrZh8VU4eCbGv0uEGc9baKnqux9"
     }
   ],
-  "updatedAt": "2026-12-26T18:06:16.4196254+00:00",
+  "updatedAt": "2026-12-26T18:08:29.3256725+00:00",
   "sandboxRelease": {
     "approved": true,
     "author": "LaMiNaT",
@@ -144,5 +144,52 @@
     "sha256": "c9a0d791d678e797b60ae77cbd1298a91290df95e47f7ac085fadbdc3d29fc32",
     "sizeBytes": 331080,
     "version": "0.1.2"
-  }
+  },
+  "core4Plugins": [
+    {
+      "id": "pulse-pc",
+      "displayName": "PulsePc",
+      "pluginType": "Pulse Pc",
+      "description": "Фундамент",
+      "author": "LaMiNaT",
+      "authorProfileId": "TYPE-LaMiNaT-22",
+      "version": "1.2.2",
+      "origin": 0,
+      "approved": true,
+      "sizeBytes": 21306,
+      "sha256": "8ce6483f70027fd0470ff0e31fa4a0679b26db729e82999bff4f32df2d118f89",
+      "downloadUrl": "https://raw.githubusercontent.com/legendalaminat/PrototypeHub-Catalog/main/pulse-pc-1-2-2-8ce6483f70027fd0470ff0e31fa4a0679b26db729e82999bff4f32df2d118f89.typehub",
+      "downloadsCount": 0,
+      "minCoreVersion": "0.11.1.4",
+      "runtimeBundles": [
+        {
+          "id": "pulse-pc-runtime",
+          "version": "1.2.2",
+          "downloadUrl": "https://raw.githubusercontent.com/legendalaminat/PrototypeHub-Catalog/main/pulse-pc-runtime-1-2-2-ac306e2326431310187496cb896b93ce47733e2370d20712a07a8ef45e655bc6.zip",
+          "sha256": "ac306e2326431310187496cb896b93ce47733e2370d20712a07a8ef45e655bc6",
+          "bytes": 6556609,
+          "expandedBytes": 26020444,
+          "runtimeGrant": "j8hkas0kEejygq4Brl/6U1hiXZ3EyRYdiwdDwxx6e4OxGUb0jrCBya2U0dapxvq7SreqKXRj4LvP0v/ZlTT7u+5jRR31eXUpf+gDTEj2e+LD/AP6re6FAcP5ZFCkEiFcbZW66XhbCIlpVqg10kXvX3IyU4uEvAiKRX0zgfZv0XTJl6pwqFHHitfTz45W4OtT3N1UPR1jsD+QYafUxoKFuET289gQJz2H+N5HJ1rvuCEKyjSqZatkSDB61Eeq42fCHpoO3L1iOOHob4wQizxxGzHAy2r4aNVmVFpE3hCxb687vcVhNUF2He+mKGTnFzy8GvsaiLsij+aqZlD4/QuZ5OERc3CDMhgeZzN++tfLsX0cTJy6lEQLsxCaUepFXFPNewyLX2PSBHDWpV07KzlQIww7b9GzVm7BoA7A6wUAXQbLajevHZPBIzeEmd7lNJ+JCQ+GypT0R6gVkN81Rd00e4hNtBc1Ser5gBh/DA1UuWo2XODVx40v/u378V1Z8y6M"
+        }
+      ],
+      "packageGrant": "f898f4h74AJw3Jo7HgHTGz3Us2NVfMGoliW3Fm0+QDbswl0NtrxFvQ0PBBQOo+r/zEdtYaREZbJXDkYeBNCrkZdh7tquV5h2w8OED8qOpYVdt8smnINUjWm3V7wg7T5TMB+PFVqM4DM0zYhIl/UXv2XcGkwlXr4o4bdWBxZGlzs2LVcQ+CXAhOh2E3H98M5vbs5Kjgdc77o91LR2Eoiq34Iq+KCDN5L05XPtHrpezD5LaZQc+v9HSRxjciv6WvkMo+xvWjUNOJACdK5EeaKkzJqtztzivNw/WzR0Q1EUZqYJP/iTSMzeC2NWGeV07JCy6gPz7++nhjAAs9Xep5IPhqd2A25q4yeGX6Y6M9lpw/yq4Bkqfv4BSaKw1sPrj0zPmkHs3udqBk6Vz2/f4MJIohn3jWwGOoMXWCK+NQzCn0PgPPFn7kL7L3aDGskgDW4/PKvuCtxN8xGFnxWju6VO3qBimJm1H5ToJW2ZLxM7vOAhxZebaukQP85L+1aNQ7P6"
+    },
+    {
+      "id": "prototypehub-sandbox",
+      "displayName": "PrototypeHub Sandbox",
+      "pluginType": "workspace-extension",
+      "description": "Полноценная среда разработки PrototypeHub: редактор, проекты, Explorer, Console и изолированный запуск кода.",
+      "author": "LaMiNaT",
+      "authorProfileId": "TYPE-LaMiNaT-22",
+      "version": "0.2.2",
+      "origin": 0,
+      "approved": true,
+      "sizeBytes": 4234788,
+      "sha256": "ee2e8fb32e4d0cc488a5324eb0cecc55a4c6a0846bdda77b05baf11100872533",
+      "downloadUrl": "https://raw.githubusercontent.com/legendalaminat/PrototypeHub-Catalog/main/prototypehub-sandbox-0-2-2-ee2e8fb32e4d0cc488a5324eb0cecc55a4c6a0846bdda77b05baf11100872533.typehub",
+      "downloadsCount": 0,
+      "minCoreVersion": "0.11.1.4",
+      "packageGrant": "CZHaMWQfSFl9x//sstGFZ64bFYpFSuEhr1vksUSWWjNGq6N1Na/IJcVUJgkOcYTtrdF0x5MFy3P5Gpuhvn+3DbqtH0n8e9yN08av2DW2tqEYIRxcZNGAA/wgjcz1olF2Ul8hJ5Lfk1kRTO40l+9JprldGUzsy0ywyNWocOgPXI1/NTyjuqFSdys6S/9XTvTkRQZaSFt8gc4xraxZFZ4SvoengYkOCzN/czmt4G/hGixJe6Zjl8C+3nT4DgLl/G8QqA45ghby4rlcjMKsukz8YzFh33Auj52i9hYttTJRx/p2kG0zfx+NPfopqRQ4IuKOITAZgyeicusQZUew45sLQfODtGv2jrZxAaIZtAviUdZVdDQDXhC7FT1F/zFTClpPdeTrm3Wy3TkRjGdZNzWfhPRPWFtvkzVwNJaP2lbuUPTmL7TuLLLIYQtFhPLdDq6WwqLEwBt8YiQqkPyYB9QUQQZEQkSGCj83py78ruujk0ef9I4sW0e1DTvsCRnmLQwI"
+    }
+  ]
 }
