@@ -129,7 +129,7 @@
       "packageGrant": "bD0wwjqBTKNSIfWFvTUSAqD67E4tkZrKcREWUtuxeouS+tDMtB6WvYowGDRgeaM8hAcnm2YK1GmiTGPdTbzg75bseZdaUPO0cIyprsu2cBTPBFwo5LPtATiJQRQNIolba0ZDrdi4armo3aN6inlr1/ms4V719WZZQQe0F5ePQCPM9rcf8VHIwo6fvDD9B7pobW6jcvutbIGlP8UbTgTnSmJU3yQDqm+LwG9dMEiGUjYOoQgkPj7t7gBzZEmHn+ykLn+dyN2spCnTm5JgnuH8xKkzx7079kzN7vztnVyNOf7zLMRpcYrxxylwfx9VF2Yf5rjXulV6042wZH3D1ll/Bcm1sAi773qyT64PrHH695OkRS0PeyQPo0ExVhprXklcYwvdKHli5sqE5uVnWKnT39nq36NXpDPNgpaF+PcpUro0RVGpQLODNODLnK5zHY8eMe3XvEpX0E6KIuovCAx8tAT+saE+nct5Kvh9cZrZh8VU4eCbGv0uEGc9baKnqux9"
     }
   ],
-  "updatedAt": "2026-12-26T18:08:29.3256725+00:00",
+  "updatedAt": "2026-12-26T19:33:05.3557056+00:00",
   "sandboxRelease": {
     "approved": true,
     "author": "LaMiNaT",
@@ -190,6 +190,23 @@
       "downloadsCount": 0,
       "minCoreVersion": "0.11.1.4",
       "packageGrant": "CZHaMWQfSFl9x//sstGFZ64bFYpFSuEhr1vksUSWWjNGq6N1Na/IJcVUJgkOcYTtrdF0x5MFy3P5Gpuhvn+3DbqtH0n8e9yN08av2DW2tqEYIRxcZNGAA/wgjcz1olF2Ul8hJ5Lfk1kRTO40l+9JprldGUzsy0ywyNWocOgPXI1/NTyjuqFSdys6S/9XTvTkRQZaSFt8gc4xraxZFZ4SvoengYkOCzN/czmt4G/hGixJe6Zjl8C+3nT4DgLl/G8QqA45ghby4rlcjMKsukz8YzFh33Auj52i9hYttTJRx/p2kG0zfx+NPfopqRQ4IuKOITAZgyeicusQZUew45sLQfODtGv2jrZxAaIZtAviUdZVdDQDXhC7FT1F/zFTClpPdeTrm3Wy3TkRjGdZNzWfhPRPWFtvkzVwNJaP2lbuUPTmL7TuLLLIYQtFhPLdDq6WwqLEwBt8YiQqkPyYB9QUQQZEQkSGCj83py78ruujk0ef9I4sW0e1DTvsCRnmLQwI"
+    },
+    {
+      "id": "prototypehub-clip-lab",
+      "displayName": "Clip Lab",
+      "pluginType": "host-tool",
+      "description": "Автоматический поиск моментов и отдельная нарезка по таймкодам. Локально, с доступным чатом и метаданными.",
+      "author": "LaMiNaT",
+      "authorProfileId": "TYPE-LaMiNaT-22",
+      "version": "0.6.8",
+      "origin": 0,
+      "approved": true,
+      "sizeBytes": 3308348,
+      "sha256": "e63bff519ccf40c864efa6dba8fad32a6e2f85a0b2484aec680a404cabc35858",
+      "downloadUrl": "https://raw.githubusercontent.com/legendalaminat/PrototypeHub-Catalog/main/prototypehub-clip-lab-0-6-8-e63bff519ccf40c864efa6dba8fad32a6e2f85a0b2484aec680a404cabc35858.typehub",
+      "downloadsCount": 0,
+      "minCoreVersion": "0.11.1.5",
+      "packageGrant": "is/q3Ee4RsE3DLsKZFLAXQCGYlnMMrtHrYMNGEITRlD1lGepvhflSa0/Wa/q8WhoiLYpwBQayFc0Gr+6KLhh9GHQTvEN7rnIY5rKF9jbtWc/huKuydByWq8tjbNYFB6/+tZn+tMd08/sH+HGkZelvqvW/4Inh6kSXJRkzVMmuqmvN4mGvhYziekhpdShF6CPZH43LfXrBYB1J/42iXgtXM98iUocV/fJrsZ/03W9CnxzTpoUWTXGxftA8SU/h1cdfzuPND2AJboeX3neYWJG9xJmd5lJvoWPYKelP2V9HBIfxd2aZ0S+hu+ooQ42nOTMirZ1ugqK99D0vGueRqhPjv0Fkvf9xd9JDO7srhApFPfWEdAiH8mP8jL9NqweC3JcvA91pgS5c9DcudA61AFwG+t2FAQ7XTKr2IRaDQ13erv3nGp9OtKGu7rUR4Yf9+qmnmcrUafeUmAHezxUcZQIz20E1AhjTxRoApk7RQMTp4GDdzUvBBzW3qCq0JLifXqj"
     }
   ]
 }
